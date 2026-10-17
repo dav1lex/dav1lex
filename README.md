@@ -1,44 +1,28 @@
 # Omer Ugur
 
-full-stack dev. made in turkiye, forged in poland. 
+Full-stack dev. Made in turkiye, forged in poland.
 
-## what i do
+## What I do
 
-**AI stuff on YOUR boxes.** not mine, not some saas.  
-rag, multi-agent, knowledge bases, llm wiring. self-hosted, you keep the repo, the prompts, the docs. when you stop paying me, it still runs. that's the point.
+- **Self-hosted AI.** RAG, multi-agent setups, knowledge bases, LLM wiring. It runs on your servers and you keep the repo, prompts and docs. If you stop paying me, it still works.
+- **Full-stack products.** Next.js, TypeScript, Cloudflare. From idea to live URL, and I stick around after the invoice.
+- **TTS research on the side.** Benchmarking open-source speech synthesis and ASR. [Blog](https://dav1lex.github.io/)
 
-**full-stack products.**  
-next.js, typescript, cloudflare (workers, d1, kv, vectorize, pages, r2). idea → deployed url. done. i don't disappear after the invoice for real.
-
-**tts research (side quest).** benchmarking open-source speech synthesis. chatterbox, xtts-v2, kokoro. asr with faster-whisper. nerdy prosody + text-normalization stuff.
-→ **[blog](https://dav1lex.github.io)**
-
-
-## stack, not a flex list, what i actually touch daily
+## Stack
 
 ```
-language     typescript / node
-frontend     next.js, react
-edge/cloud   cloudflare workers, d1, kv, vectorize, pages, r2
-ai/llm       openai, deepseek, anthropic, custom rag
-infra        docker, vps, linux, nginx
-agents       multi-agent orchestration, tool calling, vector search
-audio        whisperx, faster-whisper, xtts-v2, kokoro, chatterbox
+Language   TypeScript, Node
+Frontend   Next.js, React
+Edge       Cloudflare Workers, D1, KV, Vectorize, Pages, R2
+AI         OpenAI, DeepSeek, Anthropic, custom RAG, agents
+Infra      Docker, VPS, Linux, Nginx
+Audio      WhisperX, faster-whisper, XTTS-v2, Kokoro, Chatterbox
 ```
 
-## hire?
+## Working with me
 
-yes i do subcontracting and direct work.  
-yes i handle polish clients, in polish.  
-yes i'll write the code, deploy it, document it, and answer your dms when it breaks.  
-yes i'll tell you if your idea is bad.  no i won't build it wrong just because you're paying.  
-no i won't drown you in status updates and process for process's sake.  
-no i won't disappear for 3 weeks then say "sorry, been busy."
+- Subcontracting or direct, in English or Polish
+- I write it, deploy it, document it, and answer it
+- If your idea has a hole, I'll say so before I build it
 
-→ **[titancode.pl](https://titancode.pl)**
-
----
-
-<sub>the dev, that your project manager wishes they hired.</sub>
-
-<img src="https://user-images.githubusercontent.com/79334944/203161744-d8e42138-c0ac-4ce0-bc15-1b1944b4f6b7.gif" width="200" />
+[titancode.pl](https://titancode.pl/)
